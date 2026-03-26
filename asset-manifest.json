@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Counter-app/static/css/main.1da1d02a.css",
+    "main.js": "/Counter-app/static/js/main.3c1e570c.js",
+    "static/js/453.bdc63419.chunk.js": "/Counter-app/static/js/453.bdc63419.chunk.js",
+    "index.html": "/Counter-app/index.html",
+    "main.1da1d02a.css.map": "/Counter-app/static/css/main.1da1d02a.css.map",
+    "main.3c1e570c.js.map": "/Counter-app/static/js/main.3c1e570c.js.map",
+    "453.bdc63419.chunk.js.map": "/Counter-app/static/js/453.bdc63419.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1da1d02a.css",
+    "static/js/main.3c1e570c.js"
+  ]
+}
